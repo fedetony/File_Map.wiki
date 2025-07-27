@@ -209,7 +209,11 @@ Use `FileMap ──> Mapping ──> Process Map ──> Find Repeated` to find 
 
 Duplicates are very useful for download folders, where many copies of the same file coexist with different names. Every time your browser downloads a file it stores it with a different name, yet is the same file with the same md5 sum. Files being in the same download folder it will mark them as duplicates.
 
-After finding the duplicates/repeated, will prompt you for a selection of files which are and you can **manually** mark which ones you want to keep and which ones you want to remove. If duplicates or repeated files are found you can `Browse/Select Files` to make a selection. By default it selects the oldest version of the file, yet you may prefer to keep a diferent name. **Mark selected the files you want to Remove**.
+After finding the duplicates/repeated, will prompt you for a selection of files which are and you can **manually** mark which ones you want to keep and which ones you want to remove. If duplicates or repeated files are found you can `Browse/Select Files` to make a selection. By default it keeps the oldest version of the file and the others are marked (selected) for removal, yet you may prefer to keep a different file with a different name. 
+
+**Important:**
+- **Selected files are to be REMOVED** --> Remove
+- **Unselected files are to be KEPT**. --> Keep
 
 <img width="983" height="643" alt="Image" src="https://github.com/user-attachments/assets/7ae716c1-13eb-4b0c-9f32-90e1c5a364c1" />
 
