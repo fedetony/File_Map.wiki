@@ -77,8 +77,56 @@ You can interrupt the process while mapping at any time, it will keep the alread
 
 If you interrupt the process during the Thread the map can be continued again by using `FileMap ──> Mapping ──> Continue Mapping`.
 
+You can rename the map after with `FileMap ──> Mapping ──> Rename Map`.
+- Name must be unique
+- Name cannot contain certain characters
+- Name has to be in a single word use _ instead of spaces
 
-  
+### Mapping Update/Comparison
+
+To update a Map it is required to have the device active, and recognized. You can update using `FileMap ──> Mapping ──> Update Map`
+
+Updating a map will launch a shallow mapping and compare the shallow map with the actual selected map. Will show you the differences found between the Maps and prompt you for replacing the old Map with new information. If you opt for replacing will change the Timestamp in the Map and set the new information. Will calculate the missing files md5 values.
+
+![Image](https://github.com/user-attachments/assets/3956447b-2e87-465e-b89d-248999ecfaaf)
+
+You can make Shallow comparisons or Deep comparisons:
+- `FileMap ──> Mapping ──> Shallow Compare Maps` will compare shallow parameters.
+- `FileMap ──> Mapping ──> Deep Compare Maps` will compare shallow parameters and md5.
+
+This is specially useful as when you want to compare a file structure to another to see what have changed. For example if you make a Map a Folder and some time after you make a map of the same Folder you can make a comparison, and find out what has changed during the period of time. 
+
+Deep comparing gives more information about changes, as path changing of a file, renaming of a file or Specific changes. Shallow comparison can only distiguish between add/removed files and changes for same file (size).
+
+### Devices
+![Image](https://github.com/user-attachments/assets/92598f26-90c4-4e3b-b598-64a76c547dcf)
+File map scans for Active devices when starts. When a device is found will list them on the devices found. To see the devices use `FileMap ──> Show Devices` 
+
+You need to **match the serial of the device with the recorded serial in the Map**, for the device to be recognized as the source of the Map. 
+You can rescan the devices using `FileMap ──> Rescan Devices`
+
+You can set a different serial to a map if the map has a serial number that does not match to your device connected. 
+Use `FileMap ──> Mapping ──> Edit Serial/Mount of a Map` to set to the map the active serial. The base path of the map must exist.
+
+_**Note:** Under Windows devices may not respond correcly because the library needs to scan the device. Windows may not respond to device serial, specially external connected devices. You can rescan the devices until serial is recognized.
+
+**Note 2:** Devices under Windows may encounter different serial values as read by Linux._
+
+
+
+### Maps
+You can generate different Type of Maps:
+![Image](https://github.com/user-attachments/assets/5b19bb94-6fc4-4b0d-881c-4cf20234422a)
+
+After a map is created you can Browse or search the content of the Map.
+
+Interactive Browsing of the Maps can be done in several ways:
+![Image](https://github.com/user-attachments/assets/ab111b41-8ae6-489f-a5e7-559aeb36a926)
+
+### Search
+This is one of the most useful features of File Map.
+Once you have several maps you can make filtered searches using sql.
+
 
 ## File Map Main Menu
 ![Image](https://github.com/user-attachments/assets/8e5679af-d589-445b-86d5-1d257bc01d09)
@@ -87,6 +135,7 @@ If you interrupt the process during the Thread the map can be continued again by
 ```
 File Map
 |├── About
+|├── Show Devices
 |├── Rescan Devices
 |└── Handle Databases
 |  ├── Create New Database File
@@ -106,6 +155,7 @@ File Map
 |  ├── Deepen Shallow Map
 |  ├── Continue Mapping
 |  ├── Process Map
+|  ├── Edit Serial/Mount of a Map
 |  ├── Search in Maps
 |  ├── Back
 |└── Backup
