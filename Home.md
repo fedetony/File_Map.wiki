@@ -8,6 +8,10 @@ Welcome to the File_Map wiki!
 
 ## Using
 
+File Map can be used under Windows or under linux.
+
+_**Note:** Processes are always faster under Linux._
+
 ### Filemap Databases
 
 Filemap stores information in SQLite databases. You can use one or several databases. 
@@ -120,15 +124,14 @@ You can rescan the devices using `FileMap ──> Rescan Devices`
 You can set a different serial to a map if the map has a serial number that does not match to your device connected. 
 Use `FileMap ──> Mapping ──> Edit Serial/Mount of a Map` to set to the map the active serial. The base path of the map must exist.
 
-_**Note:** Under Windows devices may not respond correcly because the library needs to scan the device. Windows may not respond to device serial, specially external connected devices. You can rescan the devices until serial is recognized.
+_**Note:** Under Windows devices may not respond correcly because the library needs to scan the device. Windows may not respond to device serial, specially external connected devices. You can rescan the devices until serial is recognized._
 
-**Note 2:** Devices under Windows may encounter different serial values as read by Linux._
-
-
+_**Note 2:** Devices under Windows may encounter different serial values as under by Linux._
 
 ### Maps
 You can generate different Type of Maps:
-![Image](https://github.com/user-attachments/assets/5b19bb94-6fc4-4b0d-881c-4cf20234422a)
+
+<img src="https://github.com/user-attachments/assets/5b19bb94-6fc4-4b0d-881c-4cf20234422a" height="500" />
 
 After a map is created you can Browse or search the content of the Map.
 
