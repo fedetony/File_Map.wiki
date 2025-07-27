@@ -204,18 +204,20 @@ Duplicates are very useful for download folders, where many copies of the same f
 After finding the duplicates/repeated, will prompt you for a selection of files which are and you can **manually** mark which ones you want to keep and which ones you want to remove. If duplicates or repeated files are found you can `Browse/Select Files` to make a selection. By default it selects the oldest version of the file, yet you may prefer to keep a diferent name. **Mark selected the files you want to Remove**.
 
 <img width="983" height="643" alt="Image" src="https://github.com/user-attachments/assets/7ae716c1-13eb-4b0c-9f32-90e1c5a364c1" />
-<img width="1065" height="162" alt="Image" src="https://github.com/user-attachments/assets/970c3872-bfb6-4fa4-9117-8a72d79175ba" />
 
 _**Notice** it shows you the md5 and path of the file in the tip text for the actual selection._
 
 <img width="628" height="208" alt="Image" src="https://github.com/user-attachments/assets/79574ffa-0c4d-44a7-a327-79d21d186749" />
 
 After the selection, will ask you to make Keep/Remove maps or directly remove the files from the device.
+
 <img width="341" height="136" alt="Image" src="https://github.com/user-attachments/assets/39434bb5-ae14-4103-a00a-18b7e39495e8" />
 
 Remove/Keep Maps can be made without deleting the files. Select the `Selection map Remove/Keep` option.
 
 Only if you select The `Remove Selected` option will remove the files (not marked as keep) and their references on the map.
+
+<img width="1065" height="162" alt="Image" src="https://github.com/user-attachments/assets/970c3872-bfb6-4fa4-9117-8a72d79175ba" />
 
 **CAUTION: ALL ACTIONS ON PHYSICAL FILES ARE UNDER YOUR OWN RESPONSABILITY**
 
@@ -224,6 +226,7 @@ Only if you select The `Remove Selected` option will remove the files (not marke
 
 
 ## File Map Main Menu
+
 ![Image](https://github.com/user-attachments/assets/8e5679af-d589-445b-86d5-1d257bc01d09)
 
 ## File Map Menu Structure
