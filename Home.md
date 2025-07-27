@@ -135,12 +135,92 @@ You can generate different Type of Maps:
 
 After a map is created you can Browse or search the content of the Map.
 
+#### Search
+**This is one of the most useful features of File Map.**
+Once you have several maps you can make filtered searches using SQL.
+Use `FileMap ──> Mapping ──> Search in Maps` to search in any map in an active database. 
+
+Select the maps you want to search: Use `Tab` or `Space` to select the Maps you want to search. `Ctrl+A` selects all, `Ctrl+R` Removes all selections, `Ctrl+T` toggles selection. `ESC` to cancel, `ENTER` to end selection.
+
+On the SQL interface you can press `F1` to see the possible sql search possibilities:
+<img width="705" height="563" alt="Image" src="https://github.com/user-attachments/assets/af3b829e-47cc-4d8f-ae29-d7e30107d215" />
+```
+Available Operations:
+['id','dt_data_created','dt_data_modified','filepath','filename','md5','size','dt_file_created','dt_file_accessed','dt_file_modified']
+Available Operators:
+{
+    '=': 'Like (case sensitive), use * or % as wildcard',
+    '~=': 'Like (Not case sensitive), use * or % as wildcard',
+    '==': 'Exactly equal (use % wildcards)',
+    '!=': 'Not like, use * or % as wildcard',
+    '<>': 'Exactly not (use % wildcards)',
+    '>': 'Greater than',
+    '>=': 'Greater than or equal',
+    '<': 'Less than',
+    '<=': 'Less than or equal',
+    '||': 'Or',
+    '&&': 'And'
+}
+```
+
+Now enter the SQL search and you can interactively see what the sql word is going to be queried to the selected databases.
+
+Pressing `Tab` **autocompletes** the command in available operations:
+- `fil`+`Tab` --> [2] Options for fil: ['path', 'name'] Input Text:file
+- `filep`+`Tab` --> SQL WHERE: UPPER(filename) LIKE 'FILEPATH' Input Text:filepath
+
+<img width="737" height="112" alt="Image" src="https://github.com/user-attachments/assets/18c1139d-b1d8-4b49-85bf-9541166f38ee" />
+
+- _SQL WHERE:  (filepath LIKE '%test%' AND size > 20971520)_ --> shows you the sql to query the Maps database
+- _Input Text:filepath=%test% && size>20Mb_ --> what you query
+
+_**Note:** Do not forget to use wildcards `%` or `*` else it will find the exact word as you typed it._
+_This will find all exe files:_
+- _SQL WHERE: filename LIKE '%.exe'_
+- _Input Text:filename=%.exe_
+
+#### Process Map
+
+`FileMap ──> Mapping ──> Process Map` will prompt you to select a single map to process.
+You can then Browse Files/Directories, Find Duplicates/Repeated Files, Search the selected Map or make a Selection Map by selecting files or directories. You can also Export Map content as text with File Tree, Directory Tree, File Structure or Data List.
+
+#### Browsing
 Interactive Browsing of the Maps can be done in several ways:
+
 ![Image](https://github.com/user-attachments/assets/ab111b41-8ae6-489f-a5e7-559aeb36a926)
 
-### Search
-This is one of the most useful features of File Map.
-Once you have several maps you can make filtered searches using sql.
+#### Duplicates/Repeated Files
+
+This is intended to be used on **Deep** maps with completed md5 calculation. Will not stop you from using it with Shallow maps or incompleted maps.
+
+Duplicates are files with the same md5 sum, in the same folder but with different names.
+Use `FileMap ──> Mapping ──> Process Map ──> Find Duplicates` to find Duplicates.
+
+Repeated are files with the same md5 sum, in any folder within the map.
+Use `FileMap ──> Mapping ──> Process Map ──> Find Repeated` to find Repeated Files. 
+
+Duplicates are very useful for download folders, where many copies of the same file coexist with different names. Every time your browser downloads a file it stores it with a different name, yet is the same file with the same md5 sum. Files being in the same download folder it will mark them as duplicates.
+
+After finding the duplicates/repeated, will prompt you for a selection of files which are and you can **manually** mark which ones you want to keep and which ones you want to remove. If duplicates or repeated files are found you can `Browse/Select Files` to make a selection. By default it selects the oldest version of the file, yet you may prefer to keep a diferent name. **Mark selected the files you want to Remove**.
+
+<img width="983" height="643" alt="Image" src="https://github.com/user-attachments/assets/7ae716c1-13eb-4b0c-9f32-90e1c5a364c1" />
+<img width="1065" height="162" alt="Image" src="https://github.com/user-attachments/assets/970c3872-bfb6-4fa4-9117-8a72d79175ba" />
+
+_**Notice** it shows you the md5 and path of the file in the tip text for the actual selection._
+
+<img width="628" height="208" alt="Image" src="https://github.com/user-attachments/assets/79574ffa-0c4d-44a7-a327-79d21d186749" />
+
+After the selection, will ask you to make Keep/Remove maps or directly remove the files from the device.
+<img width="341" height="136" alt="Image" src="https://github.com/user-attachments/assets/39434bb5-ae14-4103-a00a-18b7e39495e8" />
+
+Remove/Keep Maps can be made without deleting the files. Select the `Selection map Remove/Keep` option.
+
+Only if you select The `Remove Selected` option will remove the files (not marked as keep) and their references on the map.
+
+**CAUTION: ALL ACTIONS ON PHYSICAL FILES ARE UNDER YOUR OWN RESPONSABILITY**
+
+**Warning: If you select remove it will _PERMANENTLY_ remove every file marked in removal map.**
+
 
 
 ## File Map Main Menu
@@ -170,6 +250,21 @@ File Map
 |  ├── Deepen Shallow Map
 |  ├── Continue Mapping
 |  ├── Process Map
+|    └── --> Select a map
+|      ├── Browse Tree
+|      ├── Browse Directories
+|      ├── Find Duplicates
+|      ├── Find Repeated
+|      ├── Search Map
+|      ├── Map Directory Selection
+|      ├── Map Files Selection
+|      ├── Export Map
+|        ├── Export Tree
+|        ├── Export Directory
+|        ├── Export File Structure
+|        ├── Export Data List
+|        ├── Back
+|      ├── Back
 |  ├── Edit Serial/Mount of a Map
 |  ├── Search in Maps
 |  ├── Back
