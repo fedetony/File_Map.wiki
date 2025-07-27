@@ -179,11 +179,19 @@ _This will find all exe files:_
 - _SQL WHERE: filename LIKE '%.exe'_
 - _Input Text:filename=%.exe_
 
+Any search will respond with a `Browse and select files` interactive treeview.
+
+<img width="966" height="323" alt="Image" src="https://github.com/user-attachments/assets/5c4ae017-14fd-484d-a9d9-298b33fb0334" />
+
+`ESC` to Cancel, `ENTER` get Selection, `ARROWS` to Navigate, `TAB/SPACE` Select a file, `CTRL+T` Toggle selection, `CTRL+A` Select ALL,
+`CTRL+R` Unselect ALL.
+
+If you have a selection made will allow you to create a Selection Map of the selected items. Will generate a separate selection map for each map on multiple searches.
+
 #### Process Map
 
 `FileMap ──> Mapping ──> Process Map` will prompt you to select a single map to process.
 You can then Browse Files/Directories, Find Duplicates/Repeated Files, Search the selected Map or make a Selection Map by selecting files or directories. You can also Export Map content as text with File Tree, Directory Tree, File Structure or Data List.
-
 #### Browsing
 Interactive Browsing of the Maps can be done in several ways:
 
