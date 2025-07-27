@@ -11,8 +11,8 @@ Welcome to the File_Map wiki!
 ### Filemap Databases
 
 Filemap stores information in SQLite databases. You can use one or several databases. 
-![Image](https://github.com/user-attachments/assets/ddcee002-ac1b-4e38-9a62-40a3df8298f2)
 
+<img src="https://github.com/user-attachments/assets/ddcee002-ac1b-4e38-9a62-40a3df8298f2" height="200" />
 
 When you run the program you can call the program using to load your database.
 
@@ -38,23 +38,33 @@ Databases must be activated to be used: When you load them from code they will a
 You can activate/deactivate databases with `FileMap ──> Handle Databases ──> Activate Database File/Deactivate Database File`
 
 Database Content:
-![Image](https://github.com/user-attachments/assets/96374dad-a4e3-47a3-86b3-d985bfb3e947)
+
+<img src="https://github.com/user-attachments/assets/96374dad-a4e3-47a3-86b3-d985bfb3e947" height="200" />
+
 Each database contains several tables: 
 - A reference table: Reference Map
 - Mapped tables: Single Map 
 
 ### Reference Map
-![Image](https://github.com/user-attachments/assets/6f9a8028-60e0-4af8-b4f4-d1e53a6c64f2)
+
+<img src="https://github.com/user-attachments/assets/6f9a8028-60e0-4af8-b4f4-d1e53a6c64f2" height="200" />
+
 The reference map contains information of each map.
 Explicitly:
-![Image](https://github.com/user-attachments/assets/831dbfb1-4cdb-4bc0-9b8b-604ea717d02b)
+
+<img src="https://github.com/user-attachments/assets/831dbfb1-4cdb-4bc0-9b8b-604ea717d02b" height="800" />
 
 ### File Maps
-![Image](https://github.com/user-attachments/assets/ae69f236-c83e-4906-8b1a-67be2c34fdeb)
+
+<img src="https://github.com/user-attachments/assets/ae69f236-c83e-4906-8b1a-67be2c34fdeb" height="200" />
+
 Each Map holds the information of the map contains information of the mapped files in a device.
-![Image](https://github.com/user-attachments/assets/755cf0f6-f0d1-474b-923b-77bd470f577b)
+
+<img src="https://github.com/user-attachments/assets/755cf0f6-f0d1-474b-923b-77bd470f577b" height="333" />
+
 Explicitly hold the following metadata:
-![Image](https://github.com/user-attachments/assets/2c4e407c-ed0c-43bb-974f-dc47d5b57de8)
+
+<img src="https://github.com/user-attachments/assets/2c4e407c-ed0c-43bb-974f-dc47d5b57de8" height="800" />
 
 ### Mapping
 A Map is a recopilation of file contents and metadata within a single device path. 
@@ -63,11 +73,11 @@ When you enter the `FileMap ──> Mapping` a summary of the maps available in 
 
 You can Create/Delete Maps with `FileMap ──> Mapping ──> Create New Map/Delete Map`
 
-There are two types of Maps: 
-- Shallow
-- Deep
+Maps can be distinguish as: 
+- Shallow (no md5)
+- Deep  (with md5)
 
-![Image](https://github.com/user-attachments/assets/c2c4bdf0-1530-48d9-915b-e9d7a7a0112f)
+<img src="https://github.com/user-attachments/assets/c2c4bdf0-1530-48d9-915b-e9d7a7a0112f" height="600" />
 
 The shallow map includes all metadata except the md5 calculation. The md5 calculation is very fast for small files, yet it can take several seconds depending the size of each file.
 
@@ -88,7 +98,7 @@ To update a Map it is required to have the device active, and recognized. You ca
 
 Updating a map will launch a shallow mapping and compare the shallow map with the actual selected map. Will show you the differences found between the Maps and prompt you for replacing the old Map with new information. If you opt for replacing will change the Timestamp in the Map and set the new information. Will calculate the missing files md5 values.
 
-![Image](https://github.com/user-attachments/assets/3956447b-2e87-465e-b89d-248999ecfaaf)
+<img src="https://github.com/user-attachments/assets/3956447b-2e87-465e-b89d-248999ecfaaf" height="500" />
 
 You can make Shallow comparisons or Deep comparisons:
 - `FileMap ──> Mapping ──> Shallow Compare Maps` will compare shallow parameters.
@@ -99,7 +109,9 @@ This is specially useful as when you want to compare a file structure to another
 Deep comparing gives more information about changes, as path changing of a file, renaming of a file or Specific changes. Shallow comparison can only distiguish between add/removed files and changes for same file (size).
 
 ### Devices
-![Image](https://github.com/user-attachments/assets/92598f26-90c4-4e3b-b598-64a76c547dcf)
+
+<img src="https://github.com/user-attachments/assets/92598f26-90c4-4e3b-b598-64a76c547dcf" height="100" />
+
 File map scans for Active devices when starts. When a device is found will list them on the devices found. To see the devices use `FileMap ──> Show Devices` 
 
 You need to **match the serial of the device with the recorded serial in the Map**, for the device to be recognized as the source of the Map. 
